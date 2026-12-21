@@ -1,5 +1,1 @@
-## Data Preparation
 
-The original dataset encountered formatting issues when opened in Excel. A corrected CSV version was prepared and used for the statistical analysis.
-
-The corrected dataset is provided in this directory, while the original dataset remains available through the UCI Machine Learning Repository.
